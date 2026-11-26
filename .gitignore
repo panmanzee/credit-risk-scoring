@@ -1,0 +1,14 @@
+SPEC.md
+data/
+mlruns/
+.venv/
+__pycache__/
+*.pyc
+*.parquet
+!tests/fixtures/*.parquet
+artifacts/*.joblib
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.env
+*.pem
